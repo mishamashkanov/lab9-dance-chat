@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Танцевальный коллектив - CRUD</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>ТАНЦЕВАЛЬНЫЙ КОЛЛЕКТИВ</h1>
+    <p><a href="/chat">🎮 Перейти в игру «Угадай число» (чат)</a></p>
+    
+    <div class="form">
+        <h3>Добавить/Редактировать</h3>
+        <input type="hidden" id="editId">
+        <input type="text" id="name" placeholder="Название танца">
+        <input type="text" id="description" placeholder="Описание">
+        <button onclick="saveItem()">Сохранить</button>
+        <button onclick="clearForm()">Очистить</button>
+    </div>
+
+    <div>
+        <input type="text" id="searchInput" placeholder="Поиск по названию...">
+        <button id="clearSearch">Очистить</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th class="sortable" onclick="toggleSort()">Название танца <span id="sortArrow"></span></th>
+                <th>Описание</th>
+                <th>Действия</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <div id="pagination"></div>
+
+    <script src="/app.js"></script>
+</body>
+</html>
